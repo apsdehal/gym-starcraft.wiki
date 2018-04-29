@@ -1,4 +1,4 @@
-- Clone TorchCraft
+- `git clone https://github.com/TorchCraft/TorchCraft`
 - If not `mkdir ~/Public`
 - cd ~/Public
 - Install zstd 
