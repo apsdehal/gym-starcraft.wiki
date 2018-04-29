@@ -6,8 +6,8 @@
 - `cd zstd && sudo make install`
 - `apt-get install libczmq-dev`
 - `sudo apt-get install libsdl2-2.0 cmake` 
-- git clone https://github.com/openbw/openbw
-- git clone https://github.com/bwapi/bwapi
+- git clone \https://github.com/openbw/openbw
+- git clone \https://github.com/openbw/bwapi
 - cd bwapi && mkdir build && cd build 
 - cmake .. -DCMAKE_BUILD_TYPE=Release -DOPENBW_DIR=../../openbw -DOPENBW_ENABLE_UI=1 -DCMAKE_INSTALL_PREFIX=~/Public/bwapi
 - make install
