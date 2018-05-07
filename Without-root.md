@@ -39,6 +39,12 @@ If the above doesn't work we need sdl2
 - Finally python installation
 - cd ../.. && pip install pybind11
 - LDFLAGS="-L$HOME/apps/usr/local/lib -L$HOME/apps/lib" CFLAGS="-I$HOME/apps/usr/local/include -I$HOME/apps/include" pip install -e .
+- Add to .zshrc or .bashrc
 
+export CFLAGS="-I$HOME/apps/usr/local/include -I$HOME/apps/include"
+export LDFLAGS="-L$HOME/apps/usr/local/lib -I$HOME/apps/lib"
+export LD_LIBRARY_PATH="$HOME/apps/usr/local/lib:$HOME/apps/lib:$LD_LIBRARY_PATH"
+
+- Always use the g++ you used to compile while running
 - Copy .mpq files to TorchCraft folder and you are ready to run.
 ```
