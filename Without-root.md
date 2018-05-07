@@ -10,7 +10,7 @@
 - make && make check
 - make install 
 - cd .. && cd zeromq-4.1.4
-- PKG_CONFIG_PATH=/home/as10656/apps/lib/pkgconfig ./configure --prefix /home/as10656/apps
+- PKG_CONFIG_PATH=$HOME/apps/lib/pkgconfig ./configure --prefix $HOME/apps
 - make
 - make install
 - export CFLAGS="-I$HOME/apps/include"
