@@ -41,7 +41,7 @@ If the above doesn't work we need sdl2 or install without -DOPENBW_ENABLE_UI opt
 - Finally python installation
 - cd ../.. && pip install pybind11
 - LDFLAGS="-L$HOME/apps/usr/local/lib -L$HOME/apps/lib" CFLAGS="-I$HOME/apps/usr/local/include -I$HOME/apps/include" pip install -e .
-- Add to .zshrc or .bashrc
+- Add following lines to .zshrc or .bashrc
 
 export CFLAGS="-I$HOME/apps/usr/local/include -I$HOME/apps/include"
 export LDFLAGS="-L$HOME/apps/usr/local/lib -L$HOME/apps/lib"
