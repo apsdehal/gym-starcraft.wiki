@@ -1,4 +1,4 @@
-**Note:** If you are looking to install without root, have a look at other [wiki](https://github.com/apsdehal/gym-starcraft/wiki/Installing-without-root)
+**Note:** If you are looking to install without root, have a look at other [wiki](https://github.com/apsdehal/gym-starcraft/wiki/Installing-without-root).
 - Create a directory where you want to install TorchCraft. In our wiki, we assume that location to be `~/Public`. Replace it with your directory in further steps. 
 - `mkdir ~/Public`
 - `cd ~/Public`
