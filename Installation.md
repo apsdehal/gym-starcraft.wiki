@@ -3,8 +3,9 @@
 - `mkdir ~/Public`
 - `cd ~/Public`
 - `git clone https://github.com/TorchCraft/TorchCraft`
+- `cd TorchCraft && git submodule update --init --recursive`
 - Now we will install zstd 
-- `git clone https://github.com/facebookresearch/zstd.git`
+- `git clone https://github.com/facebook/zstd.git`
 - `cd zstd && sudo make install`
 - `apt-get install libczmq-dev`. Use `sudo` if needed.
 - `sudo apt-get install libsdl2-2.0 cmake` 
