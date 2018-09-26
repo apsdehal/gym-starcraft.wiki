@@ -4,8 +4,8 @@
 - cd ~/Public
 - wget https://archive.org/download/zeromq_4.1.4/zeromq-4.1.4.tar.gz
 - tar xf zeromq-4.1.4.tar.gz 
-- wget https://download.libsodium.org/libsodium/releases/libsodium-1.0.13.tar.gz
-- tar xf libsodium-1.0.13.tar.gz
+- wget https://download.libsodium.org/libsodium/releases/libsodium-1.0.14.tar.gz
+- tar xf libsodium-1.0.14.tar.gz
 - cd libsodium-1.0.13
 - ./configure --prefix=$HOME/apps
 - make && make check
